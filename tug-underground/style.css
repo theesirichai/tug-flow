@@ -1,0 +1,186 @@
+.underground-theme {
+    background: linear-gradient(120deg, #181818 60%, #232526 100%);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.7);
+    border: 2px solid #222;
+}
+body {
+    font-family: 'Kanit', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #111;
+    margin: 0;
+    padding: 0;
+    color: #eaeaea;
+}
+.container {
+    max-width: 700px;
+    margin: 48px auto;
+    border-radius: 20px;
+    padding: 40px 32px;
+    backdrop-filter: blur(2px);
+}
+.profile-header h1 {
+    color: #ffb400;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-shadow: 0 2px 12px #000a;
+}
+.nav-btns {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+.nav-btn {
+    background: #222;
+    color: #ffb400;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 28px;
+    font-size: 1.08rem;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #0006;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+    outline: none;
+}
+.nav-btn:hover, .nav-btn:focus {
+    background: #ffb400;
+    color: #181818;
+    transform: translateY(-2px) scale(1.05);
+}
+.nav-btn, .theme-toggle-btn {
+    background: linear-gradient(120deg, #222 60%, #333 100%);
+    color: #ffb400;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 32px;
+    font-size: 1.08rem;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 12px #0008;
+    outline: none;
+    position: relative;
+    transition: background 0.3s, color 0.3s, transform 0.2s, box-shadow 0.2s;
+    overflow: hidden;
+}
+.nav-btn:after, .theme-toggle-btn:after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255,180,0,0.15);
+    border-radius: 50%;
+    transform: translate(-50%,-50%);
+    transition: width 0.3s, height 0.3s;
+    z-index: 0;
+}
+.nav-btn:hover:after, .theme-toggle-btn:hover:after {
+    width: 180%;
+    height: 180%;
+}
+.nav-btn:hover, .nav-btn:focus, .theme-toggle-btn:hover, .theme-toggle-btn:focus {
+    background: linear-gradient(120deg, #ffb400 60%, #ffe066 100%);
+    color: #181818;
+    transform: translateY(-2px) scale(1.07);
+    box-shadow: 0 4px 18px #ffb40055;
+}
+.nav-btn:active, .theme-toggle-btn:active {
+    transform: scale(0.97);
+    box-shadow: 0 1px 4px #000a;
+}
+.theme-toggle-btn {
+    padding: 14px 18px;
+    font-size: 1.3rem;
+    background: linear-gradient(120deg, #222 60%, #333 100%);
+    color: #ffb400;
+    margin-left: 10px;
+}
+.section {
+    margin-bottom: 32px;
+    background: #222c;
+    border-radius: 12px;
+    padding: 24px 18px;
+    box-shadow: 0 2px 12px #0005;
+    border-left: 4px solid #ffb400;
+}
+.section h2 {
+    color: #ffb400;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+.dark-theme {
+    background: #111;
+    color: #eaeaea;
+}
+.section ul {
+    padding-left: 20px;
+}
+.section ul li {
+    margin-bottom: 8px;
+    font-size: 1.08rem;
+    transition: color 0.3s;
+}
+.section ul li:hover {
+    color: #ffb400;
+    text-shadow: 0 1px 6px #ffb40044;
+}
+.light-theme {
+    background: linear-gradient(120deg, #fff 60%, #eaeaea 100%);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    border: 2px solid #eee;
+}
+.light-theme .profile-header h1 {
+    color: #222;
+    text-shadow: none;
+}
+.light-theme .section {
+    background: #fff;
+    border-left: 4px solid #ffb400;
+    color: #222;
+    box-shadow: 0 2px 12px #0001;
+}
+.light-theme .nav-btn, .light-theme .theme-toggle-btn {
+    background: linear-gradient(120deg, #eee 60%, #fff 100%);
+    color: #ffb400;
+}
+.light-theme .nav-btn:hover, .light-theme .nav-btn:focus, .light-theme .theme-toggle-btn:hover, .light-theme .theme-toggle-btn:focus {
+    background: linear-gradient(120deg, #ffb400 60%, #ffe066 100%);
+    color: #fff;
+}
+.about p {
+    font-size: 1.15rem;
+    color: #eaeaea;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+}
+/* Animation will be handled by JS */
+.contact ul li {
+    font-size: 1.08rem;
+}
+@media (max-width: 600px) {
+    .container {
+        padding: 18px 6px;
+    }
+    .profile-header h1 {
+        font-size: 1.5rem;
+    }
+    .nav-btn {
+        padding: 8px 12px;
+        font-size: 0.95rem;
+    }
+    .section h2 {
+        font-size: 1.1rem;
+    }
+}
